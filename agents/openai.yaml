@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sarah Guo Investor Lens"
+  short_description: "AI startup judgment and advisory lens"
+  default_prompt: "Use $sarah-guo-investor-lens to discuss and pressure-test my AI startup idea."
